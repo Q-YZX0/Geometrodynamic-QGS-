@@ -1,0 +1,34 @@
+=====================================================================
+QUANTUM GEOMETRODYNAMICS OF PHASE SYNCHRONIZATION (QGS) CORE LICENSE
+=====================================================================
+
+Copyright (c) 2026. All rights reserved.
+
+This source code and its mathematical derivatives are protected under a dual-licensing scheme established by the author. By accessing, compiling, or integrating this software, you agree to be bound by the following terms and conditions.
+
+---------------------------------------------------------------------
+1. OPEN-SOURCE / NON-COMMERCIAL USE (AGPLv3 COPYLEFT COMPLIANCE)
+---------------------------------------------------------------------
+For open-source developers, academic researchers, and non-commercial personal projects, this software is licensed under the GNU Affero General Public License v3 (AGPL-3.0). 
+
+Under this license, you are free to modify, distribute, and execute this code provided that:
+  a) Any application, plugin (VST/AU), digital audio workstation interface, video streaming codec, or artificial intelligence framework that utilizes, links to, or derives from this source code MUST ALSO be fully open-sourced under the same AGPLv3 terms.
+  b) This copyleft requirement extends strictly to services operated over a network (SaaS, Cloud Computing, API endpoints). If your system runs QGS algorithms remotely to serve users, you are legally obligated to publish your entire infrastructure's source code.
+
+The full text of the AGPLv3 license applies automatically to any non-paying entity and can be found at: https://www.gnu.org/licenses/agpl-3.0.html
+
+---------------------------------------------------------------------
+2. COMMERCIAL USE & PROPRIETARY INTEGRATION LICENSE
+---------------------------------------------------------------------
+If you wish to integrate the QGS engine, its phase-locking optimization layers, or its topological metric filtering arrays into proprietary, closed-source, or commercially monetized software (including but not limited to commercial streaming platforms, hardware tactile robotics, consumer electronic DSPs, or private enterprise AI infrastructure) without releasing your source code:
+
+YOU ARE STRICTLY REQUIRED TO PURCHASE A COMMERCIAL PROPRIETARY LICENSE FROM THE COPYRIGHT HOLDER.
+
+Commercial licensing grants you the legal right to operate the QGS engine under closed-source frameworks, removes the AGPLv3 copyleft restrictions, and includes custom hardware/GPU vectorization parameters (CUDA/C++ kernels).
+
+For commercial inquiries, licensing fees, and custom enterprise deployments, please contact the author directly via the repository's security/contact endpoints.
+
+---------------------------------------------------------------------
+3. DISCLAIMER OF WARRANTY
+---------------------------------------------------------------------
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
